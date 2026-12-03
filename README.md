@@ -7,18 +7,6 @@ Funciones: mapa satelital (Esri) y de calles (OpenStreetMap), atributos de cada 
 
 Si un Shapefile llega sin `.prj`, el visor revisa el rango de las coordenadas, asume un sistema (normalmente CTM12 Origen Nacional), lo avisa y permite cambiarlo en **Capas**.
 
-## Publicarlo gratis en GitHub Pages (unos 10 minutos, desde un computador)
-
-1. Entra a GitHub con tu cuenta y crea un repositorio nuevo: botón **+** (arriba a la derecha) → **New repository**.
-   - Nombre: `visor-reto` (o el que prefieras).
-   - Visibilidad: **Public** (GitHub Pages gratis requiere repositorio público).
-   - Marca **Add a README file** y pulsa **Create repository**.
-2. Descomprime `visor-reto.zip` en tu computador.
-3. En el repositorio: **Add file → Upload files**. Arrastra **todo el contenido** de la carpeta descomprimida (los archivos `index.html`, `app.js`, `app.css`, `sw.js`, `manifest.webmanifest` y las carpetas `lib` e `icons`). Pulsa **Commit changes**.
-   - Si quedó una carpeta extra (por ejemplo `visor-reto/index.html`), el enlace terminará en `/visor-reto/visor-reto/`. Lo ideal es que `index.html` quede en la raíz del repositorio.
-4. Ve a **Settings → Pages**. En **Build and deployment**, Source: **Deploy from a branch**; Branch: **main** y carpeta **/ (root)**. Pulsa **Save**.
-5. Espera 1 o 2 minutos y recarga esa página. Aparecerá el enlace, por ejemplo:
-   `https://TU-USUARIO.github.io/visor-reto/`
 
 ## Las dos formas de usarlo
 
