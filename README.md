@@ -16,7 +16,7 @@ Si un Shapefile llega sin `.prj`, el visor revisa el rango de las coordenadas, a
 - Android (Chrome): menú ⋮ → **Instalar aplicación** o **Añadir a pantalla de inicio**.
 - iPhone (Safari): botón Compartir → **Añadir a pantalla de inicio**.
 
-Ventajas de la app instalada: abre como una aplicación con el logo de RETO, funciona sin internet (las capas se ven; el mapa de fondo solo aparece en zonas ya vistas) y en **Android** aparece en el menú **Compartir** de WhatsApp: mantén presionado el archivo en el chat → Compartir → **Visor RETO**, y se abre directo.
+Ventajas de la app instalada: funciona sin internet (las capas se ven; el mapa de fondo solo aparece en zonas ya vistas) y en **Android** aparece en el menú **Compartir** de WhatsApp: mantén presionado el archivo en el chat → Compartir → **Visor RETO**, y se abre directo.
 
 ## Actualizar
 
